@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Store</title>
+  <style>
+    /* Global body style */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f0f0;
+    }
+
+    /* Navbar styling */
+    .navbar {
+      background-color: #007bff;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .navbar a:hover {
+      text-decoration: underline;
+    }
+
+    
+    .book-section {
+      padding: 20px;
+      background-color: #fff;
+      margin: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .book-section h2 {
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+   
+    .book-card {
+      display: inline-block;
+      width: 180px;
+      margin: 10px;
+      padding: 15px;
+      background-color: #e7f3ff;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+    }
+
+    .book-card img {
+      width: 100px;
+      height: 150px;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .book-card h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    
+    .buy-button {
+      display: inline-block;
+      padding: 8px 12px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .buy-button:hover {
+      background-color: #0056b3;
+    }
+
+
+    @media (max-width: 600px) {
+      .book-card {
+        width: 100%;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  
+  <div class="navbar">
+    <div class="logo"><a href="#">BookStore</a></div>
+    <div class="menu">
+      <a href="HOME.HTML">Home</a>
+      <a href="book collection.html">Books</a>
+      <a href="login.html">Login</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  
+  <div class="book-section">
+    <h2>Fiction</h2>
+    <div class="book-card">
+      <img src="download.jpeg" alt="Book 1">
+      <h3>The Great Adventure</h3>
+      <button class="buy-button">Buy</button>
+    </div>
+    <div class="book-card">
+      <img src="download (1).jpeg" alt="Book 2">
+      <h3>Mystery Tales</h3>
+      <button class="buy-button">Buy</button>
+    </div>
+  </div>
+
+  
+  <div class="book-section">
+    <h2>Science</h2>
+    <div class="book-card">
+      <img src="download (2).jpeg" alt="Book 3">
+      <h3>Physics Made Easy</h3>
+      <button class="buy-button">Buy</button>
+    </div>
+    <div class="book-card">
+      <img src="download (3).jpeg" alt="Book 4">
+      <h3>Biology Basics</h3>
+      <button class="buy-button">Buy</button>
+    </div>
+  </div>
+
+ 
+  <div class="book-section">
+    <h2>History</h2>
+    <div class="book-card">
+      <img src="download (4).jpeg" alt="Book 5">
+      <h3>World Wars</h3>
+      <button class="buy-button">Buy</button>
+    </div>
+  </div>
+
+
+  <div class="book-section">
+    <h2>Self-Help</h2>
+    <div class="book-card">
+      <img src="download (5).jpeg" alt="Book 6">
+      <h3>Success Mindset</h3>
+      <button class="buy-button">Buy</button>
+    </div>
+  </div>
+
+  
+  <div class="book-section">
+    <h2>Comics</h2>
+    <div class="book-card">
+      <img src="download (6).jpeg" alt="Book 7">
+      <h3>Superheroes</h3>
+      <button class="buy-button">Buy</button>
+    </div>
+  </div>
+
+</body>
+</html>
